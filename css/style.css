@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html,
+body {
+    background: fixed;
+    background-color: #f4f4f4;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/*=================================================================================
+    Navigation Section
+  =================================================================================*/
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: rgb(100, 100, 220);
+    padding: 1%;
+    border: 1px solid rgb(50, 50, 110);
+    align-items: center;
+    width: 100vw;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    /*border: 1px solid green; /**/
+    width: 17.5vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+#logo {
+    border: 1px solid white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+nav button {
+    background-color: rgb(5, 190, 250);
+    border: 1px solid white;
+    width: 25%;
+    height: 30px;
+    border-radius: 5px;
+    color: white;
+}
+
+nav button:hover {
+    background-color: rgb(0, 170, 230);
+    border: 1px solid rgb(191, 191, 191);
+}
+
+nav button:active {
+    background-color: rgb(0, 150, 210);
+    border: 1px solid rgb(0, 150, 210);
+}
+
+/*=================================================================================
+    Hero Section
+  =================================================================================*/
+
+.hero {
+    /*border: 1px solid blue; /**/
+    border: 1px solid rgb(210, 210, 210); /**/
+    border-radius: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1%;
+    margin-top: 2.5px;
+    align-items: center;
+    color: rgb(50, 50, 110);
+    width: 70vw;
+    height: 35rem;
+}
+
+.hero img {
+    width: 350px;
+    border: 2px solid rgb(50, 50, 110);
+    border-radius: 10px;
+}
+
+.hero img:hover {
+    filter: brightness(.975);
+}
+
+.hero-text {
+    /*border: 1px solid green; /**/
+    height: 550px;
+    width: 500px;
+    text-align: start;
+    padding: 10px;
+}
+
+.hero-text p {
+    color: rgb(60, 84, 60);
+    font-size: larger;
+}
+
+.hero-text h1 {
+    font-size: xxx-large;
+    cursor: pointer;
+}
+
+.hero-text button {
+    background-color: rgb(60, 85, 60);
+    border: 1px solid rgb(50, 50, 110);
+    width: 25%;
+    height: 30px;
+    border-radius: 5px;
+    color: white;
+    margin-left: 150px;
+}
+
+.hero-text button:hover {
+    background-color: rgb(80, 105, 80);
+    border: 1px solid rgb(70, 70, 130);
+}
+
+.hero-text button:active {
+    background-color: rgb(60, 85, 60);
+    border: 1px solid rgb(50, 50, 110);
+}
+
+
+/*=================================================================================
+    Main Section
+  =================================================================================*/
+
+main {
+    display: flex;
+    border: 1px solid rgb(210, 210, 210); /**/
+    border-radius: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 1%;
+    margin-top: 5px;
+    align-items: center;
+    width: 70vw;
+}
+
+main a {
+    /*border: 1px solid red; /**/
+    border-radius: 20px;
+    width: 32.5vw;
+    align-items: center;
+    text-align: center;
+    height: 18rem;
+    padding: 5px;
+    position: relative;
+}
+
+.about {
+    border: 2px solid rgb(50, 50, 110);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    filter: blur(1.5px) brightness(0.65);
+}
+
+.about-me {
+    position: absolute;
+    inset: 35%;
+    font-size: xx-large;
+    color: white;
+}
+
+
+  /*=================================================================================
+    Footer Section
+  =================================================================================*/
+
+footer {
+    height: 10vh;
+    text-align: center;
+    align-content: center;
+    color: rgb(110, 110, 110);
+    border: 1px solid rgb(210, 210, 210);
+    margin-top: 5px;
+    width: 100vw;
+    bottom: 0;
+}
+
