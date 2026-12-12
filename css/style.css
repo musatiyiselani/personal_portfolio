@@ -160,7 +160,6 @@ main {
     display: flex;
     border: 1px solid rgb(210, 210, 210); /**/
     border-radius: 20px;
-    display: flex;
     flex-direction: row;
     justify-content: space-around;
     padding: 1%;
@@ -269,3 +268,52 @@ footer {
     width: 80%;
     border-radius: 10px;
 }
+
+
+
+  /*=================================================================================
+    Contact Page - Main Section
+  =================================================================================*/
+
+
+#contact-details {
+    border: 5px solid rgb(50, 50, 110);; /**/
+    border-radius: 20px;
+    justify-content: space-around;
+    padding: 10%;
+    margin: 5vh;
+    align-items: center;
+    width: 70vw;
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+
+  /*=================================================================================
+    Project Page - Main Section
+  =================================================================================*/
+
+
+#main-proj .proj {
+    display: flex;
+    border: 0px solid rgb(210, 210, 210); /**/
+    border-radius: 20px;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 1%;
+    margin-top: 5px;
+    align-items: center;
+    width: 70vw;
+}
+
+#main-proj .proj a {
+    /*border: 1px solid red; /**/
+    border-radius: 20px;
+    width: 32.5vw;
+    align-items: center;
+    text-align: center;
+    height: 18rem;
+    padding: 5px;
+    position: relative;
+}
+
