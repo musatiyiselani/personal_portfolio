@@ -20,6 +20,10 @@ body {
     align-items: center;
 }
 
+  /*=================================================================================
+    Home Page
+  =================================================================================*/
+
 
 /*=================================================================================
     Navigation Section
@@ -83,6 +87,44 @@ nav button:active {
     background-color: rgb(0, 150, 210);
     border: 1px solid rgb(0, 150, 210);
 }
+
+#nav {
+    display: none;
+}
+
+/*======================================================
+    Phone Version
+  ====================================================*/
+
+@media (max-width: 767px) {
+    nav {
+        display: none;
+    }
+
+    #nav {
+        display: block;
+        background-color: rgb(100, 100, 220);
+        padding: 2%;
+        border: 1px solid rgb(50, 50, 110);
+        width: 100vw;
+        position: sticky;
+        top: 0;
+        z-index: 98;
+    }
+
+    .menu-icon {
+        color: white;
+        border: 2px solid #f4f4f4;
+        border-radius: 10px;
+        width: 25px;
+        text-align: center;
+        font-weight: bold;
+        font-size: larger;
+        cursor: pointer;
+        z-index: 99;
+    }
+}
+
 
 /*=================================================================================
     Hero Section
@@ -152,6 +194,39 @@ nav button:active {
 }
 
 
+/*======================================================
+    Phone Version
+  ====================================================*/
+
+@media (max-width: 767px) {
+    .hero {
+        border-radius: 0;
+        flex-direction: column;
+        padding: 1%;
+        margin-top: 0;
+        width: 100vw;
+        height: auto;
+    }
+
+    #space {
+        display: none;
+    }
+
+    .hero img {
+        width: 325px;
+    }
+
+    .hero-text {
+        height: auto;
+        width: 99%;
+    }
+
+    .hero-text button {
+        margin-left: 5px;
+    }
+}
+
+
 /*=================================================================================
     Main Section
   =================================================================================*/
@@ -193,6 +268,25 @@ main a {
     inset: 35%;
     font-size: xx-large;
     color: white;
+}
+
+
+/*======================================================
+    Phone Version
+  ====================================================*/
+
+@media (max-width: 767px) {
+    main {
+        border-radius: 0;
+        flex-direction: column;
+        justify-content: space-around;
+        margin-top: 0;
+        width: 100vw;
+    }
+
+    main a {
+        width: 95%;
+    }
 }
 
 
@@ -270,6 +364,41 @@ footer {
 }
 
 
+/*======================================================
+    Phone Version
+  ====================================================*/
+
+@media (max-width: 767px) {
+    #about-p {
+        flex-direction: column;
+        width: 100vw;
+    }
+
+    #about-p img {
+        width: 85vw;
+        margin-top: 10px;
+    }
+
+    #about-p .box {
+        flex-direction: column;
+        width: 100vw;
+    }
+
+    #about-p .box p {
+        padding: 10%;
+        display: none;
+    }
+
+    #about-p .box #musa-baby {
+        width: 85vw;
+    }
+
+    #about-p #chess {
+        width: 85vw;
+    }
+}
+
+
 
   /*=================================================================================
     Contact Page - Main Section
@@ -286,6 +415,21 @@ footer {
     width: 70vw;
     font-size: xx-large;
     font-weight: bold;
+}
+
+
+/*======================================================
+    Phone Version
+  ====================================================*/
+
+@media (max-width: 767px) {
+    #contact-details {
+        padding: 10%;
+        margin: 30vh;
+        width: 80vw;
+        font-size: large;
+        font-weight: 100;
+    }
 }
 
 
@@ -317,3 +461,17 @@ footer {
     position: relative;
 }
 
+
+/*======================================================
+    Phone Version
+  ====================================================*/
+
+@media (max-width: 767px) {
+    #main-proj .proj {
+        width: 100vw;
+    }
+
+    #main-proj .proj a {
+        width: 95vw;
+    }
+}
