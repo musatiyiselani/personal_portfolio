@@ -109,7 +109,8 @@ nav button:active {
         width: 100vw;
         position: sticky;
         top: 0;
-        z-index: 98;
+        z-index: 99;
+        height: 55px;
     }
 
     .menu-icon {
@@ -121,7 +122,8 @@ nav button:active {
         font-weight: bold;
         font-size: larger;
         cursor: pointer;
-        z-index: 99;
+        position: fixed;
+        z-index: 1000000;
     }
 }
 
@@ -473,5 +475,30 @@ footer {
 
     #main-proj .proj a {
         width: 95vw;
+    }
+}
+
+
+
+/*======================================================
+    Phone Side Bar thingy
+  ====================================================*/
+
+@media (max-width: 767px) {
+    .side {
+        background: #f4f4f4;
+        border: 2px solid rgb(150, 150, 150); /**/
+        display: none; /* Flex */
+        flex-direction: column;
+        justify-content: flex-start;
+        padding: 2%;
+        padding-top: 7%;
+        align-items: flex-start;
+        font-size: larger;
+        width: 50vw;
+        height: 100vh;
+        position: fixed;
+        inset: 0;
+        z-index: 100;
     }
 }
